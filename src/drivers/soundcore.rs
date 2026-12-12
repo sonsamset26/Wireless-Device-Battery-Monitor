@@ -33,6 +33,9 @@ fn vendor(service: u128) -> bool {
 
 fn matches(d: &Device) -> bool {
     let n = d.name.to_lowercase();
+    if n.contains("motion") || n.contains("soundcore") {
+        return false;
+    }
     d.services.iter().any(|&s| vendor(s)) || (d.audio() && NAMES.iter().any(|s| n.contains(s)))
 }
 
