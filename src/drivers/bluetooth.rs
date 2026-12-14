@@ -83,7 +83,7 @@ fn strip_service_suffix(n: String) -> String {
 /// them just because there is no level property.
 fn is_portable_speaker(name: &str) -> bool {
     let n = name.to_lowercase();
-    n.contains("jbl go 3") || n.contains("jbl go3") || n.contains("speaker") || n.contains("głośnik")
+    n.contains("jbl go 3") || n.contains("jbl go3") || n.contains("speaker") || n.contains("głośnik") || n.contains("motion")
 }
 
 /// Vendor drivers (AirPods, ...) also say "Bluetooth"; dedupe them by name, our own entries by key.
